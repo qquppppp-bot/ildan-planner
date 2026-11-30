@@ -670,6 +670,38 @@
       metrics:"",
       memo:"출처: @heartyanddelicious(Hearty and Delicious) 쇼츠 — 'You'll Love This Air Fryer Recipe! Easy and Incredibly Delicious!😍' (https://www.youtube.com/shorts/SjCipGSUrow). 실리콘 머핀틀이 없으면 종이호일을 컵 모양으로 깔아도 됨. 에어프라이어 기종에 따라 160도 15~20분 사이로 조정. 재료비는 대략 추정치.",
       doneOn:""
+    },
+    {
+      id:"r10",
+      title:"전자레인지 5분 카레 리조또",
+      concept:"칼도 불도 없이 전자레인지 5분 — 찬밥·고형카레·계란·치즈만으로 끝내는 1인 리조또 (원본 367만 뷰)",
+      stage:"아이디어",
+      originalUrl:"https://www.instagram.com/reel/Dakua5iTyR1/",
+      ingredients:[
+        {name:"찬밥(또는 햇반)", qty:"120g"},
+        {name:"물", qty:"130ml (수돗물 가능)"},
+        {name:"미림(맛술)", qty:"1작은술"},
+        {name:"고형 카레", qty:"1조각 (약 20g)"},
+        {name:"계란", qty:"1개"},
+        {name:"피자치즈(모짜렐라)", qty:"한 줌 (약 40g)"}
+      ],
+      cost:2200,
+      ingCount:6,
+      asmr:5,
+      quickCut:5,
+      steps:"①전자레인지용 깊은 내열용기에 밥 120g·물 130ml·미림 1작은술·고형 카레 1조각 넣고 잘 섞기\n②랩을 살짝 덮거나 뚜껑을 비스듬히 올려 600~700W에 3분 돌린 뒤 꺼내 고루 젓기\n③가운데 계란 1개를 깨 올리고 노른자에 포크로 구멍 2~3개 뚫기(폭발 방지, 필수)\n④피자치즈를 듬뿍 뿌리고 다시 1분 30초~2분 돌려 완성",
+      asmrPoints:"칼·불 없이 5분 컷, 전자레인지 문 '딸깍' + 3분 뒤 꺼낼 때 김 모락모락, 치즈가 늘어나는 클로즈업, 반숙 노른자를 터뜨려 비비는 클로즈업, 8세 기미상궁 한입 반응",
+      hook:"\"칼도 불도 없이 5분, 전자레인지가 리조또를 만들었다\"",
+      timeline:"0~2초 내열용기에 밥·물·카레 넣고 섞기 + 훅 / 2~5초 전자레인지 3분 타이머 / 5~7초 꺼내 고루 젓기 / 7~9초 계란 깨 올리고 포크로 구멍 2~3개 / 9~11초 치즈 듬뿍 / 11~14초 다시 1분 30초~2분 / 14~17초 치즈 늘리는 클로즈업 / 17~20초 노른자 터뜨려 비비기 + 딸 한입",
+      taste:"딸: \"이거 그냥 가게 리조또인데?\"",
+      subtitles:"NO KNIFE NO FIRE / 5 MIN CURRY RISOTTO / 전자레인지 5분 / 367만 뷰 / 노른자 구멍 필수",
+      shotDone:"미정",
+      ingredientStatus:"미정",
+      shootDate:"",
+      uploadDate:"",
+      metrics:"",
+      memo:"출처: @china__kurashi(ちな) 인스타 릴스 — 367만 재생·3.1만 좋아요, 2026-11-09 오리콘 보도(https://www.oricon.co.jp/news/2491564/full/). 원본은 밥 120g·물 130cc·미림 1작은술에 고형 카레를 녹여 3분 → 계란·치즈 올려 1분 30초~2분. 노른자에 포크로 구멍을 뚫지 않으면 폭발하니 필수, 전자레인지 출력이 낮으면 30초씩 추가. 물은 수돗물로 대체 가능. 재료비는 대략 추정치(햇반 600 + 카레 300 + 계란 350 + 치즈 800 + 미림 100).",
+      doneOn:""
     }
   ];
 
@@ -745,7 +777,7 @@
      - seedMerged 에 기록된 id 는 다시 넣지 않으므로, 사용자가 지운 소재는 살아나지 않는다.
      - 이미 같은 id 가 있으면 건너뛴다(중복 방지). */
   var LOAD_ADDED = [];
-  var NEW_SEED_IDS = ["r6","r7","r8","r9"];   /* 2026-11-28 바이럴 푸드 3종 + 2026-11-29 또띠아 키쉬 */
+  var NEW_SEED_IDS = ["r6","r7","r8","r9","r10"];   /* 2026-11-28 바이럴 푸드 3종 + 2026-11-29 또띠아 키쉬 + 2026-11-30 5분 카레 리조또 */
   function mergeNewSeeds(){
     LOAD_ADDED = [];
     if(!state || !Array.isArray(state.recipes)) return;
